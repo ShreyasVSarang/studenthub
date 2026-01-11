@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "548510172510",
+    "project_id": "studenthub-ecef3",
+    "storage_bucket": "studenthub-ecef3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548510172510:android:9c8d239f6476196bc73bcf",
+        "android_client_info": {
+          "package_name": "com.example.studenthub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFP9-si3ZpCO3KSSlKAf6CsZw-GnddfTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
